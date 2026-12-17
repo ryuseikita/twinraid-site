@@ -1,0 +1,73 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#171522;--red:#b62e13;--tone:#ff552b;--paper:#fffaf2;--line:#17152230}
+body{margin:0;background:radial-gradient(#46362c0c 1px,transparent 1.5px) top/13px 13px,var(--paper);color:var(--ink);font:500 1.05rem/1.92 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif;overflow-wrap:anywhere}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.25rem}
+header,footer,main{max-width:1090px;width:91%;margin:auto}
+header{padding:1.35rem 0;border-bottom:3px solid}
+nav{font-size:.925rem}nav strong{color:var(--red);border-bottom:3px solid}
+a{color:var(--red);font-weight:700;text-underline-offset:.3em}
+a:hover{color:#6f1b09}a:focus-visible,summary:focus-visible{outline:3px solid #0561cc;outline-offset:5px}
+header a{color:var(--ink);text-decoration:none}header a:hover{color:var(--red)}
+.brand{font-weight:900;line-height:1.35;font-size:1.48rem;transform:skew(-5deg)}
+.brand span{color:var(--tone);font-size:1.3em;vertical-align:middle}
+main{max-width:800px;padding:clamp(2.3rem,7vw,6rem) 0}
+footer{font-size:.88rem;padding:2.3rem 0 3rem;border-top:2px solid}
+h1,h2,small{font-weight:900;letter-spacing:-.04em;line-height:1.37}
+h1{font-size:clamp(2rem,5.5vw,3.6rem);margin:.5rem 0 2rem}
+h2{font-size:clamp(1.3rem,3vw,1.86rem);margin:3.3rem 0 1rem;border-left:.33em solid var(--tone);padding-left:.48em}
+small{font-size:.9rem;letter-spacing:.14em;color:var(--red);font-family:"Avenir Next",system-ui,sans-serif}
+mark{background:#ffe16a;color:#3a2400}aside{background:#ffdd5e;padding:.65rem 4.5%;font-weight:700;text-align:center;color:#2f260f;font-size:.86rem}
+summary{font-weight:700;cursor:pointer}summary::marker{color:var(--red)}
+details{border-block-start:1px solid var(--line);padding:1.25rem 0}
+details:last-of-type{border-bottom:1px solid var(--line)}details p{margin:.8em 0 0}
+.index{padding:2.7rem 0 4rem;max-width:1090px}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4%}
+img{display:block;max-width:100%;height:auto;outline:4px solid var(--ink);box-shadow:12px 12px var(--tone)}
+.hero img{width:100%}
+.hero h1{font-size:clamp(2.5rem,6.5vw,5.2rem);transform:skew(-6deg);line-height:1.17}
+.hero p{font-weight:700;font-size:clamp(1rem,1.8vw,1.3rem)}
+.play{max-width:810px;margin:5.5rem auto auto}.play h2{margin-top:.4em;font-size:clamp(1.6rem,4vw,2.7rem);border:none;padding:0}
+.note{font-size:.95rem;margin-top:2rem}.play img{margin-top:2rem}
+.button{display:inline-block;padding:.75rem 1.2rem;background:var(--ink);color:white;text-decoration:none;transform:skew(-6deg);box-shadow:5px 5px var(--tone);margin-right:1.5rem}.button:hover{background:#672412;color:white}.how{display:inline-block;margin:1rem 0}
+.narrow{display:none}
+@media(max-width:780px){
+  .hero{grid-template-columns:1fr;gap:2rem}.hero img{max-width:470px;margin:auto;width:96%}
+  body{font-size:1rem}.index{padding-top:1.9rem}nav{font-size:.84rem;column-gap:.9rem;row-gap:.45rem}
+  header{padding-bottom:1.1rem;gap:1rem}
+  .play{margin-top:4rem}.hero h1{font-size:clamp(2rem,12.5vw,4.4rem);margin-bottom:1.1rem}
+  img{box-shadow:7px 7px var(--tone);outline-width:3px}
+}
+@media(max-width:465px){.narrow{display:block}nav{font-size:.8rem;column-gap:.75rem}}
+/* サポートと規約の共通レイアウト */
+body{line-break:strict}
+.brand span{position:relative;color:var(--red);display:inline-block;margin-right:.28em}
+.brand span::after{content:"✦";position:absolute;font-size:.5em;right:-.35em;top:.05em;color:var(--tone)}
+.support,.privacy,.terms{max-width:760px}
+.support h1,.privacy h1,.terms h1{font-size:clamp(1.8rem,6.8vw,3rem);margin-bottom:1.3rem}
+.support #contact{border:1px solid var(--line);border-top:4px solid var(--ink);background:#fffefa;padding:clamp(1rem,4vw,2rem);box-shadow:0 5px 0 #1715220a}
+.support #contact p:first-child{margin-top:0}
+.support #contact p:last-child{margin-bottom:0}
+.support .button{margin:.35rem 0 .55rem;transform:none;padding:.8rem 1.4rem;line-height:1.6;max-width:100%;text-align:center}
+.button span{color:#ff9c68;margin-left:.25em}
+.guide{font-size:.91rem}
+.terms h2,.privacy h2{font-size:clamp(1.16rem,3vw,1.46rem);line-height:1.55}
+.guide,summary{text-wrap:pretty}
+.terms>p:first-of-type,.privacy>p:first-of-type{font-size:.9rem;color:#484456;border-bottom:1px solid var(--line);padding-bottom:1.4rem}
+main li+li{margin-top:.55em}
+main ul,main ol{padding-left:1.55em}
+table{width:100%;border-collapse:collapse;font-size:.94rem;text-align:left;line-height:1.7;background:#fffefa}
+th,td{padding:.84rem;border:1px solid var(--line);vertical-align:top}
+th{background:var(--ink);color:#fff}th:first-child{width:32%}th:last-child{width:36%}
+td:first-child{font-weight:700}
+#contact{scroll-margin-top:1.25rem}
+@media(max-width:600px){
+  header{gap:.65rem}
+  nav{width:100%;font-size:clamp(.75rem,3.45vw,.9rem);column-gap:.28rem}
+  nav a,nav strong{padding:.35rem 0}
+  .support .button{width:100%;font-size:clamp(.83rem,3.9vw,1rem);padding:.9rem .25rem}
+  .support,.privacy,.terms{padding-top:1.65rem}
+  .privacy h1{font-size:clamp(1.6rem,7.35vw,2.1rem)}
+  th,td{padding:.55rem .4rem}
+  table{font-size:.82rem}
+  main h2{margin-top:2.4rem}
+}
